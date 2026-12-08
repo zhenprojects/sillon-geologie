@@ -14,7 +14,7 @@ Les données sont simplifiées (environ 20 m) et converties en GeoJSON WGS84 pou
 
 ## Contenu
 
-Le dépôt ne contient que l’index et la documentation. Les couches sont des **assets de la release `geologie-1`** :
+Le dépôt ne contient que l’index et la documentation. Les couches sont des **assets de la release `geologie-1`** : **86 départements, 172 fichiers, 2,27 Go**. Release : https://github.com/zhenprojects/sillon-geologie/releases/tag/geologie-1
 
 ```text
 034_formations.geojson    formations géologiques (S_FGEOL)
