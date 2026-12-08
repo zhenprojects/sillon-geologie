@@ -1,0 +1,2348 @@
+{
+ "version": 1,
+ "genere_le": "2026-12-08T12:48:18+00:00",
+ "source": "BRGM — BD Charm-50 (cartes géologiques harmonisées au 1/50 000)",
+ "licence": "Licence Ouverte 2.0 (Etalab)",
+ "date_donnees": "2019",
+ "echelle": "1/50 000",
+ "tolerance_deg": 0.0002,
+ "departements": {
+  "001": {
+   "nom": "",
+   "formations": {
+    "fichier": "001_formations.geojson",
+    "n": 12671,
+    "octets": 14211202,
+    "sha256": "c896680cbf047543cf279c0580eca35ef248360d53275278563110c54a185788",
+    "bbox": [
+     4.728292,
+     45.610828,
+     6.17035,
+     46.519787
+    ]
+   },
+   "failles": {
+    "fichier": "001_failles.geojson",
+    "n": 36565,
+    "octets": 13841821,
+    "sha256": "cd181bf9b9b512e23ce6d5ea98d9a26af4c6293eced9e917ae3da4b1740f91c3",
+    "bbox": [
+     4.728292,
+     45.610828,
+     6.17035,
+     46.519712
+    ]
+   }
+  },
+  "002": {
+   "nom": "",
+   "formations": {
+    "fichier": "002_formations.geojson",
+    "n": 15887,
+    "octets": 20370129,
+    "sha256": "77c66c7edbf4c9177e31f29fb6eed07802677218ce397b79e68016ff7ecc98e2",
+    "bbox": [
+     2.958559,
+     48.838475,
+     4.255698,
+     50.06927
+    ]
+   },
+   "failles": {
+    "fichier": "002_failles.geojson",
+    "n": 46004,
+    "octets": 18816156,
+    "sha256": "c219a5487a9e8cd19c767ba2428b50d916f16c392e41e0bdd0cbd81624831c2c",
+    "bbox": [
+     2.958559,
+     48.838475,
+     4.255698,
+     50.06927
+    ]
+   }
+  },
+  "003": {
+   "nom": "",
+   "formations": {
+    "fichier": "003_formations.geojson",
+    "n": 14113,
+    "octets": 16882270,
+    "sha256": "26891166fa10947579f5d2e34b6bb06393c988a644298c1fd19f9771f3218d62",
+    "bbox": [
+     2.276821,
+     45.930958,
+     4.005747,
+     46.803876
+    ]
+   },
+   "failles": {
+    "fichier": "003_failles.geojson",
+    "n": 39969,
+    "octets": 15627183,
+    "sha256": "02a9357e0e0a1301343fd5be49cb59e6d21d5f0cd5b6b4d99d2bd51689fccef2",
+    "bbox": [
+     2.276821,
+     45.930958,
+     4.005747,
+     46.803876
+    ]
+   }
+  },
+  "004": {
+   "nom": "",
+   "formations": {
+    "fichier": "004_formations.geojson",
+    "n": 31408,
+    "octets": 27034158,
+    "sha256": "b0d1244540204bcd41a468b7abf7478fcaacd8f80f6b697999710817a9d375df",
+    "bbox": [
+     5.496832,
+     43.668282,
+     6.96903,
+     44.659997
+    ]
+   },
+   "failles": {
+    "fichier": "004_failles.geojson",
+    "n": 87830,
+    "octets": 30163930,
+    "sha256": "44c2685148d792e7751a96c86d71ea62033d505a3b153ceb3d84d8d2720ea080",
+    "bbox": [
+     5.496832,
+     43.668282,
+     6.96903,
+     44.659997
+    ]
+   }
+  },
+  "005": {
+   "nom": "",
+   "formations": {
+    "fichier": "005_formations.geojson",
+    "n": 39660,
+    "octets": 32752380,
+    "sha256": "a183792eb9fe22997f49a5bf972d59026f7cf4d78f4e1455549e9698a4e9dc5f",
+    "bbox": [
+     5.418392,
+     44.186266,
+     7.077104,
+     45.12685
+    ]
+   },
+   "failles": {
+    "fichier": "005_failles.geojson",
+    "n": 111030,
+    "octets": 36268428,
+    "sha256": "938170efa47043e61caf09df629f02b4f2a5666014b7bfd83089042d98439fe5",
+    "bbox": [
+     5.418526,
+     44.186266,
+     7.077104,
+     45.12685
+    ]
+   }
+  },
+  "006": {
+   "nom": "",
+   "formations": {
+    "fichier": "006_formations.geojson",
+    "n": 26101,
+    "octets": 21371109,
+    "sha256": "261fcf1192680148a5606e2e0f5c470c5178a2e5e59b65496fff57e05ebe5a55",
+    "bbox": [
+     6.63532,
+     43.480061,
+     7.718807,
+     44.361051
+    ]
+   },
+   "failles": {
+    "fichier": "006_failles.geojson",
+    "n": 70202,
+    "octets": 23873027,
+    "sha256": "250416fa9c9f4a395649594507877bcb16309d0a406ed5252fd75a296380ea83",
+    "bbox": [
+     6.63532,
+     43.480061,
+     7.718807,
+     44.361051
+    ]
+   }
+  },
+  "007": {
+   "nom": "",
+   "formations": {
+    "fichier": "007_formations.geojson",
+    "n": 10661,
+    "octets": 11086013,
+    "sha256": "253e97461689e6cf728bd09c27eca336af031025a46ed21646f536ed77d4c3ae",
+    "bbox": [
+     3.861303,
+     44.26443,
+     4.886587,
+     45.366077
+    ]
+   },
+   "failles": {
+    "fichier": "007_failles.geojson",
+    "n": 32460,
+    "octets": 11726628,
+    "sha256": "9f88e498c7a216a11e706777b69f6fe748c3b6dacf0d4ffe26098402173d3e93",
+    "bbox": [
+     3.861303,
+     44.26443,
+     4.886587,
+     45.366077
+    ]
+   }
+  },
+  "008": {
+   "nom": "",
+   "formations": {
+    "fichier": "008_formations.geojson",
+    "n": 6153,
+    "octets": 9241345,
+    "sha256": "476627d6de3644cffc68441cea033812712a95f4a42f7625adc4c33e883acdaa",
+    "bbox": [
+     4.025023,
+     49.226591,
+     5.39352,
+     50.169174
+    ]
+   },
+   "failles": {
+    "fichier": "008_failles.geojson",
+    "n": 17729,
+    "octets": 7887849,
+    "sha256": "e53c7f5cd02ea2e599d9b441c420b10d6e6a32bcd0a2c7dff8ad4d9149a7dfb3",
+    "bbox": [
+     4.025119,
+     49.226591,
+     5.393525,
+     50.169174
+    ]
+   }
+  },
+  "009": {
+   "nom": "",
+   "formations": {
+    "fichier": "009_formations.geojson",
+    "n": 11636,
+    "octets": 11642283,
+    "sha256": "1f27ed00c9d62d51a6b48e132872373cf4903761ebf764dbdc2b70ced84e8317",
+    "bbox": [
+     0.826125,
+     42.571498,
+     2.175989,
+     43.316039
+    ]
+   },
+   "failles": {
+    "fichier": "009_failles.geojson",
+    "n": 33736,
+    "octets": 12123591,
+    "sha256": "b8fcc2cf53e1aa2633c612749780439832461dcf8de5e6789e2d67a6368a765a",
+    "bbox": [
+     0.826125,
+     42.571498,
+     2.176047,
+     43.316039
+    ]
+   }
+  },
+  "010": {
+   "nom": "",
+   "formations": {
+    "fichier": "010_formations.geojson",
+    "n": 5057,
+    "octets": 8375687,
+    "sha256": "c1a5c64c315a9d8fc494c19574903cfef2d107ee5ae08e2edead380c30359e16",
+    "bbox": [
+     3.383344,
+     47.923494,
+     4.864624,
+     48.716584
+    ]
+   },
+   "failles": {
+    "fichier": "010_failles.geojson",
+    "n": 14103,
+    "octets": 6839486,
+    "sha256": "91aeefef473b77d2fbe8c4b4e8ea5152f392439d071478c90f4eb14e3c24bd88",
+    "bbox": [
+     3.383285,
+     47.923494,
+     4.864624,
+     48.716584
+    ]
+   }
+  },
+  "011": {
+   "nom": "",
+   "formations": {
+    "fichier": "011_formations.geojson",
+    "n": 15909,
+    "octets": 17259878,
+    "sha256": "dfb3066c499e1db5c9ccd6eaba73262f290b11305ff3c6828107308fa3c8f6d4",
+    "bbox": [
+     1.68842,
+     42.648919,
+     3.240553,
+     43.460124
+    ]
+   },
+   "failles": {
+    "fichier": "011_failles.geojson",
+    "n": 50374,
+    "octets": 18593269,
+    "sha256": "ffcc332694068e60687069330c0ddcded118e324d472510f8328e34c3d07e56f",
+    "bbox": [
+     1.68842,
+     42.648919,
+     3.240553,
+     43.460124
+    ]
+   }
+  },
+  "012": {
+   "nom": "",
+   "formations": {
+    "fichier": "012_formations.geojson",
+    "n": 18277,
+    "octets": 19137749,
+    "sha256": "503daa168f7345983428af1a19530218909a8fdb55128bd331812f53ef1a578f",
+    "bbox": [
+     1.838404,
+     43.690478,
+     3.451571,
+     44.941227
+    ]
+   },
+   "failles": {
+    "fichier": "012_failles.geojson",
+    "n": 47523,
+    "octets": 18228656,
+    "sha256": "37c66c938eddd0247946fef19358ebb333de793988ad74c4b93df2be8f528916",
+    "bbox": [
+     1.838404,
+     43.690478,
+     3.451571,
+     44.941227
+    ]
+   }
+  },
+  "013": {
+   "nom": "",
+   "formations": {
+    "fichier": "013_formations.geojson",
+    "n": 11140,
+    "octets": 11898114,
+    "sha256": "ede6e4665563a539d1ae32618b624c9053a66b91648f21653e3dd6ae4816c093",
+    "bbox": [
+     4.229999,
+     43.15731,
+     5.813235,
+     43.923868
+    ]
+   },
+   "failles": {
+    "fichier": "013_failles.geojson",
+    "n": 30326,
+    "octets": 11753987,
+    "sha256": "c594c3e119b67f41e91c35750d2309596dd1ddae76e1cc347df3621bf6505211",
+    "bbox": [
+     4.229999,
+     43.15736,
+     5.813235,
+     43.923868
+    ]
+   }
+  },
+  "014": {
+   "nom": "",
+   "formations": {
+    "fichier": "014_formations.geojson",
+    "n": 8862,
+    "octets": 10499859,
+    "sha256": "9e74f3255929b96f98ca38b66f09a7a8438174b8e27724a212e2ebd93c967aa2",
+    "bbox": [
+     -1.159515,
+     48.751534,
+     0.446228,
+     49.429854
+    ]
+   },
+   "failles": {
+    "fichier": "014_failles.geojson",
+    "n": 25363,
+    "octets": 10083399,
+    "sha256": "02b5e90babc3caed9eadad33fc34cd9986c8ecc048dc7bc1476a83b3a8e1f035",
+    "bbox": [
+     -1.159515,
+     48.751534,
+     0.446228,
+     49.429854
+    ]
+   }
+  },
+  "015": {
+   "nom": "",
+   "formations": {
+    "fichier": "015_formations.geojson",
+    "n": 14237,
+    "octets": 14349321,
+    "sha256": "5b42fe8d373154c0f48f2c15347f1128613a33673a4d6bd3d9624ed71c835953",
+    "bbox": [
+     2.062912,
+     44.615541,
+     3.371353,
+     45.483257
+    ]
+   },
+   "failles": {
+    "fichier": "015_failles.geojson",
+    "n": 35288,
+    "octets": 13549477,
+    "sha256": "ce218cdf9a403ded6e34f0194ba9398415b96a71f7c7c7d9c317404382cbd88d",
+    "bbox": [
+     2.063052,
+     44.615541,
+     3.371409,
+     45.483257
+    ]
+   }
+  },
+  "016": {
+   "nom": "",
+   "formations": {
+    "fichier": "016_formations.geojson",
+    "n": 8275,
+    "octets": 11364993,
+    "sha256": "7a1074d9fad5e37cb53a5a271a6285c37f1c5e656333a0de28c520d88de1afdb",
+    "bbox": [
+     -0.46306,
+     45.191639,
+     0.947003,
+     46.140737
+    ]
+   },
+   "failles": {
+    "fichier": "016_failles.geojson",
+    "n": 21221,
+    "octets": 9492938,
+    "sha256": "6053eda0927c1907d32d32b7820a49bdab9dd5535b1bd25abdcf0e609b4e1956",
+    "bbox": [
+     -0.46306,
+     45.191639,
+     0.947003,
+     46.140737
+    ]
+   }
+  },
+  "017": {
+   "nom": "",
+   "formations": {
+    "fichier": "017_formations.geojson",
+    "n": 3955,
+    "octets": 7146438,
+    "sha256": "857fe02ecd6f0ba3a73fba7afed22354b2e88b4bdb0cb7b6948e7197a02b227e",
+    "bbox": [
+     -1.562891,
+     45.088733,
+     0.006084,
+     46.37183
+    ]
+   },
+   "failles": {
+    "fichier": "017_failles.geojson",
+    "n": 11202,
+    "octets": 5627438,
+    "sha256": "4656055e76ca60edf96ebc6c31a992157451ce494bcc8a16e761d09b9655d19e",
+    "bbox": [
+     -1.562891,
+     45.088733,
+     0.006084,
+     46.37183
+    ]
+   }
+  },
+  "018": {
+   "nom": "",
+   "formations": {
+    "fichier": "018_formations.geojson",
+    "n": 15230,
+    "octets": 18338710,
+    "sha256": "52ef0a03f85bd7ce314e65c2a8f141151b6b1da12ec4ef97e04a416d6751f49f",
+    "bbox": [
+     1.774458,
+     46.420406,
+     3.079393,
+     47.629058
+    ]
+   },
+   "failles": {
+    "fichier": "018_failles.geojson",
+    "n": 40473,
+    "octets": 16289416,
+    "sha256": "c565c8c43d263c0c7612c6d5b1348539da79c905ff6a970b21a4b848620019ad",
+    "bbox": [
+     1.774458,
+     46.420462,
+     3.079387,
+     47.629058
+    ]
+   }
+  },
+  "019": {
+   "nom": "",
+   "formations": {
+    "fichier": "019_formations.geojson",
+    "n": 8797,
+    "octets": 11288345,
+    "sha256": "e8e30fba9a0cbf325d160e9011c75b2b79d8883a19b0d8435287ba676f588f68",
+    "bbox": [
+     1.227074,
+     44.920294,
+     2.528835,
+     45.765129
+    ]
+   },
+   "failles": {
+    "fichier": "019_failles.geojson",
+    "n": 21257,
+    "octets": 9239038,
+    "sha256": "524e51564039c88d521f20ad058bc0c5cc80a63143980d4059bd6a9d156fe890",
+    "bbox": [
+     1.227074,
+     44.920294,
+     2.528835,
+     45.765129
+    ]
+   }
+  },
+  "021": {
+   "nom": "",
+   "formations": {
+    "fichier": "021_formations.geojson",
+    "n": 13960,
+    "octets": 18051868,
+    "sha256": "f7ba9df02748226ca4ccd65b476d8ae4209380e949c5422a0fdaf017822434b1",
+    "bbox": [
+     4.065195,
+     46.900013,
+     5.518588,
+     48.031383
+    ]
+   },
+   "failles": {
+    "fichier": "021_failles.geojson",
+    "n": 47545,
+    "octets": 18480748,
+    "sha256": "93647e3794a8188f990e8b3faac1b98ef5108c63efccff49580ef7d20129eda8",
+    "bbox": [
+     4.065189,
+     46.900013,
+     5.518588,
+     48.031399
+    ]
+   }
+  },
+  "022": {
+   "nom": "",
+   "formations": {
+    "fichier": "022_formations.geojson",
+    "n": 13541,
+    "octets": 14442150,
+    "sha256": "ad64f26921a15cc13debb768a1b6c81a52d18b3325ff2fbe58def78257bf2062",
+    "bbox": [
+     -3.665744,
+     48.032508,
+     -1.909012,
+     48.89206
+    ]
+   },
+   "failles": {
+    "fichier": "022_failles.geojson",
+    "n": 36393,
+    "octets": 13534576,
+    "sha256": "9ee2885d681ba4d10d300cb26f33ef0769a3c522e1d18c6559ff4ef17fedaccd",
+    "bbox": [
+     -3.665744,
+     48.032563,
+     -1.909012,
+     48.89206
+    ]
+   }
+  },
+  "023": {
+   "nom": "",
+   "formations": {
+    "fichier": "023_formations.geojson",
+    "n": 7856,
+    "octets": 10334458,
+    "sha256": "f30f14a15fb58be8f70e8fa35dcab23783b07903cbfbf652317d79a06042e5c3",
+    "bbox": [
+     1.372566,
+     45.663358,
+     2.611573,
+     46.455339
+    ]
+   },
+   "failles": {
+    "fichier": "023_failles.geojson",
+    "n": 22870,
+    "octets": 9309556,
+    "sha256": "0e5cab654f80c8cfa6191caaea604bf7d0d1fe9ff104cf52f2f33150ebac2fe1",
+    "bbox": [
+     1.372566,
+     45.663358,
+     2.611573,
+     46.455339
+    ]
+   }
+  },
+  "024": {
+   "nom": "",
+   "formations": {
+    "fichier": "024_formations.geojson",
+    "n": 19039,
+    "octets": 29640479,
+    "sha256": "d50e8c6e67612d3fea622b30cd585bb15c75f80da44680b876866a6292d5f122",
+    "bbox": [
+     -0.041981,
+     44.570746,
+     1.448266,
+     45.714576
+    ]
+   },
+   "failles": {
+    "fichier": "024_failles.geojson",
+    "n": 53354,
+    "octets": 23551287,
+    "sha256": "f1844a2eb0e8a902cbf95b2ad40102af216a2782fd0b7319aac0f39c6652fc0f",
+    "bbox": [
+     -0.041981,
+     44.570746,
+     1.448264,
+     45.714576
+    ]
+   }
+  },
+  "025": {
+   "nom": "",
+   "formations": {
+    "fichier": "025_formations.geojson",
+    "n": 7409,
+    "octets": 8922688,
+    "sha256": "3473090e31ce3d5022429f59649d09edc5186afe6ebc8b8e19f3cf23617c0310",
+    "bbox": [
+     5.698727,
+     46.553574,
+     7.061934,
+     47.579917
+    ]
+   },
+   "failles": {
+    "fichier": "025_failles.geojson",
+    "n": 25166,
+    "octets": 9326303,
+    "sha256": "daf546f3c0dd5b1c61a64dab68ce1025c520ad86fe77d45ff1f2b098c3efd73a",
+    "bbox": [
+     5.698733,
+     46.553574,
+     7.061934,
+     47.579909
+    ]
+   }
+  },
+  "026": {
+   "nom": "",
+   "formations": {
+    "fichier": "026_formations.geojson",
+    "n": 17773,
+    "octets": 18363667,
+    "sha256": "a0512f4493279f318601b61b41f0de959a62779d12fb534f27ebb9813ac55298",
+    "bbox": [
+     4.646815,
+     44.115408,
+     5.830437,
+     45.34405
+    ]
+   },
+   "failles": {
+    "fichier": "026_failles.geojson",
+    "n": 50442,
+    "octets": 18412859,
+    "sha256": "927ed622b593e244fffd2936b8c505d2252651c4e55f4c1c6af5cdcdb5d11998",
+    "bbox": [
+     4.646815,
+     44.115408,
+     5.830437,
+     45.34405
+    ]
+   }
+  },
+  "027": {
+   "nom": "",
+   "formations": {
+    "fichier": "027_formations.geojson",
+    "n": 8013,
+    "octets": 10291083,
+    "sha256": "8fb4a75337e0937c8a4e00446634b9139d0aebb08b8b5d1317fbccbce73ed5e8",
+    "bbox": [
+     0.296726,
+     48.666452,
+     1.802655,
+     49.485107
+    ]
+   },
+   "failles": {
+    "fichier": "027_failles.geojson",
+    "n": 19245,
+    "octets": 8544949,
+    "sha256": "ea2ebfafb6b65f300a54dbbe994b86cfd52131eaa7a94dabb27402ee5f846554",
+    "bbox": [
+     0.296726,
+     48.666518,
+     1.802655,
+     49.485107
+    ]
+   }
+  },
+  "028": {
+   "nom": "",
+   "formations": {
+    "fichier": "028_formations.geojson",
+    "n": 4270,
+    "octets": 7646920,
+    "sha256": "eceb2e52370e97aeb5d3d9659e411facbdf9bbb57b153a2d3ba4cfd980e30050",
+    "bbox": [
+     0.755652,
+     47.953741,
+     1.994644,
+     48.94105
+    ]
+   },
+   "failles": {
+    "fichier": "028_failles.geojson",
+    "n": 11372,
+    "octets": 5982272,
+    "sha256": "6be4f39701325286d0e51b951864da398a83d3f98ba7b4fb08e6ba9c80c3184d",
+    "bbox": [
+     0.755652,
+     47.953741,
+     1.994644,
+     48.941048
+    ]
+   }
+  },
+  "029": {
+   "nom": "",
+   "formations": {
+    "fichier": "029_formations.geojson",
+    "n": 15063,
+    "octets": 15655720,
+    "sha256": "532a3278e436938a5fb27a8d772efc0505bdce65a87f8f19e90123114e1ba5a3",
+    "bbox": [
+     -5.141351,
+     47.701084,
+     -3.386773,
+     48.753619
+    ]
+   },
+   "failles": {
+    "fichier": "029_failles.geojson",
+    "n": 47193,
+    "octets": 16461196,
+    "sha256": "accd1dca1fa5e4d39132305f54aad0af27ba18dc4aa4b8eed8a109834f1d712b",
+    "bbox": [
+     -5.141351,
+     47.701084,
+     -3.386837,
+     48.753619
+    ]
+   }
+  },
+  "02A": {
+   "nom": "",
+   "formations": {
+    "fichier": "02A_formations.geojson",
+    "n": 7841,
+    "octets": 6553890,
+    "sha256": "7b03bde3ff860072538730ed262ac2fdd0d1dc61253731415da8b8c8027ea0f3",
+    "bbox": [
+     8.534685,
+     41.333621,
+     9.408119,
+     42.381392
+    ]
+   },
+   "failles": {
+    "fichier": "02A_failles.geojson",
+    "n": 24773,
+    "octets": 7779315,
+    "sha256": "ad206f0df6ff269b106299e49cf54fc7d5d8ae804e69be086f5a8baa4b087da4",
+    "bbox": [
+     8.534685,
+     41.333621,
+     9.408076,
+     42.381392
+    ]
+   }
+  },
+  "02B": {
+   "nom": "",
+   "formations": {
+    "fichier": "02B_formations.geojson",
+    "n": 11983,
+    "octets": 10989826,
+    "sha256": "5a2bf1b396c7fe30e8db06e999f698999df54ff7bb5ae61f47a95447757c5fc2",
+    "bbox": [
+     8.573388,
+     41.83213,
+     9.55993,
+     43.027713
+    ]
+   },
+   "failles": {
+    "fichier": "02B_failles.geojson",
+    "n": 33633,
+    "octets": 11357518,
+    "sha256": "9ee61e769716a848c63d66aacc18e177cfb902ded20428c088ef80bfca893643",
+    "bbox": [
+     8.573388,
+     41.832156,
+     9.55993,
+     43.027713
+    ]
+   }
+  },
+  "030": {
+   "nom": "",
+   "formations": {
+    "fichier": "030_formations.geojson",
+    "n": 11145,
+    "octets": 12003881,
+    "sha256": "c8e4ee30876febcd83acc32ffe05a26147c67083a7b804645f3ffccaeb560f7b",
+    "bbox": [
+     3.262263,
+     43.460186,
+     4.845341,
+     44.459728
+    ]
+   },
+   "failles": {
+    "fichier": "030_failles.geojson",
+    "n": 30539,
+    "octets": 11666089,
+    "sha256": "83fdab86e9aacabdb1341b48e2984a72e0f1224bb583acbb02a2d1737f1ae441",
+    "bbox": [
+     3.262263,
+     43.460186,
+     4.845335,
+     44.459728
+    ]
+   }
+  },
+  "031": {
+   "nom": "",
+   "formations": {
+    "fichier": "031_formations.geojson",
+    "n": 14162,
+    "octets": 15755984,
+    "sha256": "bfa5f78b0958e42e4e02027944460786d9e1a4dd3252ee7cb3a8d7a561cd583c",
+    "bbox": [
+     0.441298,
+     42.689523,
+     2.04828,
+     43.921369
+    ]
+   },
+   "failles": {
+    "fichier": "031_failles.geojson",
+    "n": 40001,
+    "octets": 14996294,
+    "sha256": "944ecbc5e51211dd468ba967602fe2fe3a18bccc8ba36c0c2bcb7b2c8691f02a",
+    "bbox": [
+     0.441298,
+     42.689486,
+     2.04828,
+     43.921369
+    ]
+   }
+  },
+  "032": {
+   "nom": "",
+   "formations": {
+    "fichier": "032_formations.geojson",
+    "n": 11797,
+    "octets": 18718967,
+    "sha256": "3011765885918bb48df23c1d301bb92de00c3f882de87cab68b4fb6b8d17bba7",
+    "bbox": [
+     -0.282095,
+     43.310909,
+     1.202719,
+     44.08013
+    ]
+   },
+   "failles": {
+    "fichier": "032_failles.geojson",
+    "n": 33200,
+    "octets": 15003850,
+    "sha256": "387043a05d1e2da354a9a24413b685135a8313c977713d13640398dcf3fbc8d1",
+    "bbox": [
+     -0.282095,
+     43.310909,
+     1.202719,
+     44.08013
+    ]
+   }
+  },
+  "033": {
+   "nom": "",
+   "formations": {
+    "fichier": "033_formations.geojson",
+    "n": 7045,
+    "octets": 13660046,
+    "sha256": "a11bdc36718daa1e3af1c12d31c00abca765877e61b54f2ddd4ce3ab2973b6fb",
+    "bbox": [
+     -1.262288,
+     44.193827,
+     0.315066,
+     45.573586
+    ]
+   },
+   "failles": {
+    "fichier": "033_failles.geojson",
+    "n": 17920,
+    "octets": 9686139,
+    "sha256": "e201dabed8d5ad82fd022efcde60d3fa068b4956ab9528d109b5197702b17176",
+    "bbox": [
+     -1.26219,
+     44.193827,
+     0.315078,
+     45.573586
+    ]
+   }
+  },
+  "034": {
+   "nom": "",
+   "formations": {
+    "fichier": "034_formations.geojson",
+    "n": 20139,
+    "octets": 18076401,
+    "sha256": "478d29251cc4514a7ef76d86707ea3245f1366c1ea6a8241230045e2d1eb7a72",
+    "bbox": [
+     2.539402,
+     43.212819,
+     4.194553,
+     43.972725
+    ]
+   },
+   "failles": {
+    "fichier": "034_failles.geojson",
+    "n": 60404,
+    "octets": 20497698,
+    "sha256": "1d8b769df23c7cf27bef4fd1b9c28f9fa49bb78b31e278911c1484235f4ae498",
+    "bbox": [
+     2.539402,
+     43.212819,
+     4.194553,
+     43.972725
+    ]
+   }
+  },
+  "035": {
+   "nom": "",
+   "formations": {
+    "fichier": "035_formations.geojson",
+    "n": 11588,
+    "octets": 13329534,
+    "sha256": "07d2a5997b144eda271795e40acdad9d004cf61d68a69e68b2e4a09d8b028852",
+    "bbox": [
+     -2.289515,
+     47.631331,
+     -1.015782,
+     48.712315
+    ]
+   },
+   "failles": {
+    "fichier": "035_failles.geojson",
+    "n": 33263,
+    "octets": 12480789,
+    "sha256": "969569370ce5c29df3233356204e05378884e50b50a6d7a700c5f47675b73439",
+    "bbox": [
+     -2.289515,
+     47.631331,
+     -1.015782,
+     48.712315
+    ]
+   }
+  },
+  "036": {
+   "nom": "",
+   "formations": {
+    "fichier": "036_formations.geojson",
+    "n": 12379,
+    "octets": 16012807,
+    "sha256": "ec46405daafeb9c6f2b6c311727efe4401bfa4cc97751ba87150502d3a4a3794",
+    "bbox": [
+     0.867476,
+     46.347187,
+     2.204586,
+     47.2773
+    ]
+   },
+   "failles": {
+    "fichier": "036_failles.geojson",
+    "n": 28906,
+    "octets": 13020337,
+    "sha256": "e8239d9aa8b1f84e2f2120b793b214f43cc092e8ccf54bd77619553ccf52e708",
+    "bbox": [
+     0.867481,
+     46.347187,
+     2.204586,
+     47.2773
+    ]
+   }
+  },
+  "037": {
+   "nom": "",
+   "formations": {
+    "fichier": "037_formations.geojson",
+    "n": 5132,
+    "octets": 9432182,
+    "sha256": "8643d2b758f296dd9a5a8addaf086ddb4627876a7b073e207ef3d2f25929fba8",
+    "bbox": [
+     0.052963,
+     46.736619,
+     1.365886,
+     47.709698
+    ]
+   },
+   "failles": {
+    "fichier": "037_failles.geojson",
+    "n": 12124,
+    "octets": 6944175,
+    "sha256": "32516895a6178cea74f190453060ba6bb8b80ce137a656dbcde129ca19a31105",
+    "bbox": [
+     0.052963,
+     46.736619,
+     1.365886,
+     47.709698
+    ]
+   }
+  },
+  "038": {
+   "nom": "",
+   "formations": {
+    "fichier": "038_formations.geojson",
+    "n": 21037,
+    "octets": 20908437,
+    "sha256": "fb7a30aa29d45e56d88ccc25a85f88c310f580b44dafde3f14e48fa46c1c02b6",
+    "bbox": [
+     4.741506,
+     44.695898,
+     6.359226,
+     45.883708
+    ]
+   },
+   "failles": {
+    "fichier": "038_failles.geojson",
+    "n": 60787,
+    "octets": 21639908,
+    "sha256": "d45af435bbc713502dc3728e2c275589d544e48d0a5828c8fa96498655a1d920",
+    "bbox": [
+     4.741506,
+     44.695898,
+     6.359226,
+     45.883708
+    ]
+   }
+  },
+  "039": {
+   "nom": "",
+   "formations": {
+    "fichier": "039_formations.geojson",
+    "n": 9919,
+    "octets": 11149091,
+    "sha256": "df987a03cafca4a913fe63405faa379af1aa9dbed114a2b93d262a04f99e5b9f",
+    "bbox": [
+     5.251315,
+     46.260693,
+     6.207162,
+     47.305265
+    ]
+   },
+   "failles": {
+    "fichier": "039_failles.geojson",
+    "n": 30167,
+    "octets": 11296994,
+    "sha256": "c27f6bbfa6ff870399d3540e3e914b29a54aefb6acec326aafd88ee9327b67a6",
+    "bbox": [
+     5.251315,
+     46.260693,
+     6.207162,
+     47.305265
+    ]
+   }
+  },
+  "040": {
+   "nom": "",
+   "formations": {
+    "fichier": "040_formations.geojson",
+    "n": 7757,
+    "octets": 13161345,
+    "sha256": "ca58b5340efa50b4ad563c702eb7ee1fa941323e6e87bebf7cacfb23a11cf843",
+    "bbox": [
+     -1.524836,
+     43.487609,
+     0.137026,
+     44.532209
+    ]
+   },
+   "failles": {
+    "fichier": "040_failles.geojson",
+    "n": 18165,
+    "octets": 9731851,
+    "sha256": "0a7f25af4791860a5c70dd700b3990154de77c8a7a889e27beff7e814ce43898",
+    "bbox": [
+     -1.524836,
+     43.487609,
+     0.137032,
+     44.532209
+    ]
+   }
+  },
+  "041": {
+   "nom": "",
+   "formations": {
+    "fichier": "041_formations.geojson",
+    "n": 13385,
+    "octets": 15273745,
+    "sha256": "04d6338eb4d2515152bdc7617c3478ca3266c0413faa2f4a4f060fee2ed3e596",
+    "bbox": [
+     0.580312,
+     47.186221,
+     2.247892,
+     48.133072
+    ]
+   },
+   "failles": {
+    "fichier": "041_failles.geojson",
+    "n": 34173,
+    "octets": 14212385,
+    "sha256": "a03544091f1b1189cccd8e7646d53f8dddd7fb1f96dccdb84021b61ca58a7cdd",
+    "bbox": [
+     0.580312,
+     47.186221,
+     2.247892,
+     48.133072
+    ]
+   }
+  },
+  "042": {
+   "nom": "",
+   "formations": {
+    "fichier": "042_formations.geojson",
+    "n": 8859,
+    "octets": 8623963,
+    "sha256": "a0354cdca8ce843e80ea62c86c5a6b62049d1b45662823a8f28504eab872d2c6",
+    "bbox": [
+     3.688133,
+     45.23131,
+     4.760538,
+     46.276469
+    ]
+   },
+   "failles": {
+    "fichier": "042_failles.geojson",
+    "n": 27296,
+    "octets": 9393358,
+    "sha256": "253ace393997e6b0c08f9ab8e05d73e5d44b7ecadfb3fa81b687c3ddfc34b223",
+    "bbox": [
+     3.688133,
+     45.23131,
+     4.760538,
+     46.276469
+    ]
+   }
+  },
+  "043": {
+   "nom": "",
+   "formations": {
+    "fichier": "043_formations.geojson",
+    "n": 8409,
+    "octets": 8524721,
+    "sha256": "11dbff2b014e7e4b21d0c9fbb0eece59145dc983995342ac2b6a994a9233233f",
+    "bbox": [
+     3.082197,
+     44.743871,
+     4.490642,
+     45.427587
+    ]
+   },
+   "failles": {
+    "fichier": "043_failles.geojson",
+    "n": 20891,
+    "octets": 7872161,
+    "sha256": "771c77c585b71b63782c7596ccdbfe467badbe3fa670f4729a2aa5e90728f20d",
+    "bbox": [
+     3.082197,
+     44.743871,
+     4.490642,
+     45.427587
+    ]
+   }
+  },
+  "044": {
+   "nom": "",
+   "formations": {
+    "fichier": "044_formations.geojson",
+    "n": 9891,
+    "octets": 11402492,
+    "sha256": "63482becb06d4c51de92ed92728b1bceceb2750ab39a2b4e63b1516de0b5e08e",
+    "bbox": [
+     -2.55892,
+     46.860069,
+     -0.923457,
+     47.835863
+    ]
+   },
+   "failles": {
+    "fichier": "044_failles.geojson",
+    "n": 25836,
+    "octets": 10557448,
+    "sha256": "ba870cff3bff086223bf307233a4b4a0dc48726e45f846fe412e4095d7611948",
+    "bbox": [
+     -2.55892,
+     46.860069,
+     -0.923457,
+     47.835863
+    ]
+   }
+  },
+  "045": {
+   "nom": "",
+   "formations": {
+    "fichier": "045_formations.geojson",
+    "n": 5313,
+    "octets": 8016218,
+    "sha256": "854cf5346fbf095a157e17a4dcafab225ebe25cdb71c3b61e58f37004b7f685f",
+    "bbox": [
+     1.511369,
+     47.482971,
+     3.129032,
+     48.344938
+    ]
+   },
+   "failles": {
+    "fichier": "045_failles.geojson",
+    "n": 13065,
+    "octets": 6435409,
+    "sha256": "49511061d5c2f10f0535c190317e1d5900e34c89cd6a18e18f7949bc08fcc04d",
+    "bbox": [
+     1.511369,
+     47.482971,
+     3.129032,
+     48.344938
+    ]
+   }
+  },
+  "046": {
+   "nom": "",
+   "formations": {
+    "fichier": "046_formations.geojson",
+    "n": 15852,
+    "octets": 18518904,
+    "sha256": "1da2e8140bb0a1dde4574d3a4f0dd9eaf947a91338482e456f337e9181fcf811",
+    "bbox": [
+     0.981526,
+     44.20304,
+     2.211213,
+     45.046705
+    ]
+   },
+   "failles": {
+    "fichier": "046_failles.geojson",
+    "n": 33585,
+    "octets": 14418266,
+    "sha256": "d2be9fd2976b978c4a161ed92b529c62830e3ca25974041de4fd7f6530a95a43",
+    "bbox": [
+     0.981526,
+     44.20304,
+     2.211213,
+     45.046705
+    ]
+   }
+  },
+  "047": {
+   "nom": "",
+   "formations": {
+    "fichier": "047_formations.geojson",
+    "n": 8280,
+    "octets": 14864224,
+    "sha256": "7a488df7a151e828ecafa0cc44ebbed5027bee630a0f2e92058ec3279542a488",
+    "bbox": [
+     -0.140668,
+     43.972856,
+     1.078215,
+     44.765391
+    ]
+   },
+   "failles": {
+    "fichier": "047_failles.geojson",
+    "n": 21143,
+    "octets": 10757569,
+    "sha256": "ad5b5df084d5c3075172bdcd64002955db040462f62127a239b85ac6ac28f1af",
+    "bbox": [
+     -0.140668,
+     43.972856,
+     1.078174,
+     44.765388
+    ]
+   }
+  },
+  "048": {
+   "nom": "",
+   "formations": {
+    "fichier": "048_formations.geojson",
+    "n": 16860,
+    "octets": 16337318,
+    "sha256": "f6a5ff758cc7a5b75f45e73374baa6e07e473cdc5be07c5b5d705b0e216b9853",
+    "bbox": [
+     2.981428,
+     44.109288,
+     3.998078,
+     44.975727
+    ]
+   },
+   "failles": {
+    "fichier": "048_failles.geojson",
+    "n": 40904,
+    "octets": 15339284,
+    "sha256": "a1dd06ff161ec76692144721afee674400deb9dc2fc475a3a490a99160a37f6c",
+    "bbox": [
+     2.981428,
+     44.109288,
+     3.998078,
+     44.975727
+    ]
+   }
+  },
+  "049": {
+   "nom": "",
+   "formations": {
+    "fichier": "049_formations.geojson",
+    "n": 10103,
+    "octets": 12238897,
+    "sha256": "566e0b190d2cb83df8249279e93c481f0a2bcdc8e15ba2aae29c16e070d7157b",
+    "bbox": [
+     -1.354187,
+     46.968675,
+     0.234523,
+     47.810027
+    ]
+   },
+   "failles": {
+    "fichier": "049_failles.geojson",
+    "n": 25713,
+    "octets": 10855033,
+    "sha256": "9242045520fefc2584c7fe81410de5cc76f0da3e7d858ecaae2851adae5ca088",
+    "bbox": [
+     -1.354187,
+     46.968675,
+     0.234523,
+     47.810027
+    ]
+   }
+  },
+  "050": {
+   "nom": "",
+   "formations": {
+    "fichier": "050_formations.geojson",
+    "n": 9676,
+    "octets": 10900399,
+    "sha256": "8b90e1ad02f05bf832cc88c73687c493995ea764f1f32656b7df20cba6e8f536",
+    "bbox": [
+     -1.948508,
+     48.456043,
+     -0.734756,
+     49.727663
+    ]
+   },
+   "failles": {
+    "fichier": "050_failles.geojson",
+    "n": 25839,
+    "octets": 10301910,
+    "sha256": "cf963185ce3d0130afa3df31aaebe56014e5553c3d270575cdbf55d9c5bc53a9",
+    "bbox": [
+     -1.948508,
+     48.456043,
+     -0.734751,
+     49.727663
+    ]
+   }
+  },
+  "051": {
+   "nom": "",
+   "formations": {
+    "fichier": "051_formations.geojson",
+    "n": 8829,
+    "octets": 13021543,
+    "sha256": "50afb14a0e7be34fbf719fce6fbbbcc51ef531b28c0210160cb48f8c4bc1f359",
+    "bbox": [
+     3.395816,
+     48.515179,
+     5.03983,
+     49.407726
+    ]
+   },
+   "failles": {
+    "fichier": "051_failles.geojson",
+    "n": 24579,
+    "octets": 11108717,
+    "sha256": "af61ca2b9b3f2a995e068170877780c452f53dd78768eca98d0163afcb5839d1",
+    "bbox": [
+     3.395816,
+     48.515179,
+     5.03983,
+     49.407726
+    ]
+   }
+  },
+  "052": {
+   "nom": "",
+   "formations": {
+    "fichier": "052_formations.geojson",
+    "n": 4034,
+    "octets": 8678353,
+    "sha256": "dad19c6965762a4dede42c9dd39d6b141abcad0505036efa437976a87b9e6b08",
+    "bbox": [
+     4.626821,
+     47.576564,
+     5.890869,
+     48.689321
+    ]
+   },
+   "failles": {
+    "fichier": "052_failles.geojson",
+    "n": 12199,
+    "octets": 6716490,
+    "sha256": "40cd958b00af8c9b360bed66f57f7d2fb1a60a29f3506d658cae151592655451",
+    "bbox": [
+     4.626821,
+     47.576564,
+     5.890869,
+     48.689321
+    ]
+   }
+  },
+  "053": {
+   "nom": "",
+   "formations": {
+    "fichier": "053_formations.geojson",
+    "n": 17879,
+    "octets": 16253915,
+    "sha256": "ebc854ea61dfd6a97997e9bc617a76b421bc90be17ab5197f202853a97f068bb",
+    "bbox": [
+     -1.238895,
+     47.733366,
+     -0.049453,
+     48.567985
+    ]
+   },
+   "failles": {
+    "fichier": "053_failles.geojson",
+    "n": 52993,
+    "octets": 17987827,
+    "sha256": "6b39abe757582f7cc9740c002d0ba5b4697769fc9cdeb2162ca19c1ed4c35cf4",
+    "bbox": [
+     -1.238895,
+     47.733366,
+     -0.049453,
+     48.567985
+    ]
+   }
+  },
+  "054": {
+   "nom": "",
+   "formations": {
+    "fichier": "054_formations.geojson",
+    "n": 4076,
+    "octets": 7502553,
+    "sha256": "e401e1b8d725795d8542f8d0ee90f2e1946eac8b137ab26e00ae92c995927c8a",
+    "bbox": [
+     5.425891,
+     48.349023,
+     7.123181,
+     49.563128
+    ]
+   },
+   "failles": {
+    "fichier": "054_failles.geojson",
+    "n": 11178,
+    "octets": 5893688,
+    "sha256": "c0cf3e8da2129e7b3caf6edd48fcd33cb6b4c4bff24aaccab98dd4de0e752288",
+    "bbox": [
+     5.425891,
+     48.348984,
+     7.123181,
+     49.563173
+    ]
+   }
+  },
+  "055": {
+   "nom": "",
+   "formations": {
+    "fichier": "055_formations.geojson",
+    "n": 3526,
+    "octets": 7794793,
+    "sha256": "e4f7ae3a12e175f60a02ef79ce4147547c2e32194975a6f5847cafea8c7bb08b",
+    "bbox": [
+     4.888573,
+     48.40899,
+     5.854177,
+     49.617111
+    ]
+   },
+   "failles": {
+    "fichier": "055_failles.geojson",
+    "n": 8965,
+    "octets": 5593514,
+    "sha256": "a747121fff38eb860c3ac3dee3cd4d6326221647d7c946e469470700b395eecd",
+    "bbox": [
+     4.888573,
+     48.40899,
+     5.854177,
+     49.617111
+    ]
+   }
+  },
+  "056": {
+   "nom": "",
+   "formations": {
+    "fichier": "056_formations.geojson",
+    "n": 11785,
+    "octets": 12960758,
+    "sha256": "4247ae4e857e058bc60d32406a752dbb7b40d45444557779cf47b20a57baef63",
+    "bbox": [
+     -3.734846,
+     47.277935,
+     -2.035604,
+     48.210849
+    ]
+   },
+   "failles": {
+    "fichier": "056_failles.geojson",
+    "n": 34546,
+    "octets": 12616763,
+    "sha256": "0282916af293771b4c4af9e0ee4e811a56b00e8488f2d923ac3102b8c3b297b4",
+    "bbox": [
+     -3.734846,
+     47.277935,
+     -2.035582,
+     48.210849
+    ]
+   }
+  },
+  "057": {
+   "nom": "",
+   "formations": {
+    "fichier": "057_formations.geojson",
+    "n": 8941,
+    "octets": 13666175,
+    "sha256": "9f06b00a6fab221aa35fd4f0e12f1760a4bf2b618195794295dfe46cffa56f8f",
+    "bbox": [
+     5.891449,
+     48.526729,
+     7.640055,
+     49.514594
+    ]
+   },
+   "failles": {
+    "fichier": "057_failles.geojson",
+    "n": 24885,
+    "octets": 11436901,
+    "sha256": "c21d7cc11e953eb3ea8217fe19e8607aa94996af74b5e2c774c6fb9d9d2bfb16",
+    "bbox": [
+     5.891449,
+     48.526729,
+     7.640055,
+     49.514594
+    ]
+   }
+  },
+  "058": {
+   "nom": "",
+   "formations": {
+    "fichier": "058_formations.geojson",
+    "n": 12463,
+    "octets": 13645608,
+    "sha256": "228b969c85b0e4554f02bdbf6c02f2942262c49a869bc4f9a8d93949d62fa041",
+    "bbox": [
+     2.845182,
+     46.650668,
+     4.231997,
+     47.588103
+    ]
+   },
+   "failles": {
+    "fichier": "058_failles.geojson",
+    "n": 35699,
+    "octets": 13627589,
+    "sha256": "1e204b29af8105816d30d6cc661665ad044357f33ec7962a5fdd4b7b6b8fd1ac",
+    "bbox": [
+     2.845182,
+     46.650668,
+     4.231942,
+     47.588103
+    ]
+   }
+  },
+  "060": {
+   "nom": "",
+   "formations": {
+    "fichier": "060_formations.geojson",
+    "n": 7405,
+    "octets": 10454340,
+    "sha256": "6c55754bfd8d82ca8996aa83718fc9f9503b40cfb7c439954cd7fd09b1452e5c",
+    "bbox": [
+     1.688603,
+     49.06045,
+     3.166161,
+     49.763761
+    ]
+   },
+   "failles": {
+    "fichier": "060_failles.geojson",
+    "n": 20886,
+    "octets": 9016994,
+    "sha256": "fec2c704a41ea203c0241eefe5bb7a142f522bec7adb034ede8ddf397bba71d4",
+    "bbox": [
+     1.688603,
+     49.06045,
+     3.166161,
+     49.763761
+    ]
+   }
+  },
+  "061": {
+   "nom": "",
+   "formations": {
+    "fichier": "061_formations.geojson",
+    "n": 9027,
+    "octets": 11358370,
+    "sha256": "7c0b31a27a552c87383cbc3f175fc6d8094435b4b2f264d9912a057658129a3c",
+    "bbox": [
+     -0.860496,
+     48.179889,
+     0.976472,
+     48.972551
+    ]
+   },
+   "failles": {
+    "fichier": "061_failles.geojson",
+    "n": 26079,
+    "octets": 10780872,
+    "sha256": "e7c7c83a05d7a09b411c4c88e606c9ecdbd7fa18f288ebe65a90e2f144d6847b",
+    "bbox": [
+     -0.860496,
+     48.179889,
+     0.976472,
+     48.972551
+    ]
+   }
+  },
+  "063": {
+   "nom": "",
+   "formations": {
+    "fichier": "063_formations.geojson",
+    "n": 16216,
+    "octets": 17811018,
+    "sha256": "52ecd5b4fc714db9384154e185ab8579a1dad6748d69123433788e616da91b62",
+    "bbox": [
+     2.387893,
+     45.287071,
+     3.985634,
+     46.256595
+    ]
+   },
+   "failles": {
+    "fichier": "063_failles.geojson",
+    "n": 42670,
+    "octets": 16449736,
+    "sha256": "b945539bc941929c757918a24874142b63276831c871e9e97e626219b064089d",
+    "bbox": [
+     2.38802,
+     45.287077,
+     3.985634,
+     46.256595
+    ]
+   }
+  },
+  "064": {
+   "nom": "",
+   "formations": {
+    "fichier": "064_formations.geojson",
+    "n": 13037,
+    "octets": 15715933,
+    "sha256": "ac268404b11a9f57f2ad3ab802f3b4b965c5172d76a642e0101631762099a1c3",
+    "bbox": [
+     -1.786196,
+     42.777547,
+     0.029715,
+     43.596614
+    ]
+   },
+   "failles": {
+    "fichier": "064_failles.geojson",
+    "n": 38858,
+    "octets": 15308049,
+    "sha256": "a49dc89b47e7a395bcb5f5e045ee450d44c86c428c65b36e011475ff72b0d050",
+    "bbox": [
+     -1.78616,
+     42.777547,
+     0.029715,
+     43.596614
+    ]
+   }
+  },
+  "065": {
+   "nom": "",
+   "formations": {
+    "fichier": "065_formations.geojson",
+    "n": 13453,
+    "octets": 13302485,
+    "sha256": "7869b70824572bff1a96b315b4466359bf3a0097b69eccea9f83bae8aa5ef24d",
+    "bbox": [
+     -0.32715,
+     42.673143,
+     0.646213,
+     43.61302
+    ]
+   },
+   "failles": {
+    "fichier": "065_failles.geojson",
+    "n": 38469,
+    "octets": 14031675,
+    "sha256": "2ffb7913e41577f6aaffb16f7d9644bb962da5573055009b22696dd02630ad4a",
+    "bbox": [
+     -0.32715,
+     42.673192,
+     0.646213,
+     43.61302
+    ]
+   }
+  },
+  "066": {
+   "nom": "",
+   "formations": {
+    "fichier": "066_formations.geojson",
+    "n": 10000,
+    "octets": 9314713,
+    "sha256": "6deb76276051e873d63b93b86164a9ac20a6f54250766ddf2bdd6adf37e562c4",
+    "bbox": [
+     1.721788,
+     42.333066,
+     3.177815,
+     42.918354
+    ]
+   },
+   "failles": {
+    "fichier": "066_failles.geojson",
+    "n": 26539,
+    "octets": 9487496,
+    "sha256": "848e7313ffca85c7734d5cfad3f83f583c457ef78ddab3c72b128a3d5c4b05e7",
+    "bbox": [
+     1.721848,
+     42.333066,
+     3.177815,
+     42.918354
+    ]
+   }
+  },
+  "067": {
+   "nom": "",
+   "formations": {
+    "fichier": "067_formations.geojson",
+    "n": 7852,
+    "octets": 8291618,
+    "sha256": "423af730f7127ad8ecec809c52ff05599f41f9007b84f333ac12c5826ec619da",
+    "bbox": [
+     6.94035,
+     48.121165,
+     8.23337,
+     49.077906
+    ]
+   },
+   "failles": {
+    "fichier": "067_failles.geojson",
+    "n": 22659,
+    "octets": 8406710,
+    "sha256": "f2b5df489b1df9f149140caf1a80b57ccacbdc003eb985fb1c26871f5f1f8980",
+    "bbox": [
+     6.94035,
+     48.121165,
+     8.23337,
+     49.077906
+    ]
+   }
+  },
+  "068": {
+   "nom": "",
+   "formations": {
+    "fichier": "068_formations.geojson",
+    "n": 7722,
+    "octets": 7197866,
+    "sha256": "26a7bd398ded418c6678585aca88a7f63d56bbd19b8f0fcb4ba01e353e22d673",
+    "bbox": [
+     6.841038,
+     47.420362,
+     7.622194,
+     48.311207
+    ]
+   },
+   "failles": {
+    "fichier": "068_failles.geojson",
+    "n": 22647,
+    "octets": 7770190,
+    "sha256": "78870d378afae5ab6f23ec67eea48a34aa15ba57cb0114672aa45036f7f0afd6",
+    "bbox": [
+     6.841038,
+     47.420362,
+     7.622194,
+     48.311207
+    ]
+   }
+  },
+  "069": {
+   "nom": "",
+   "formations": {
+    "fichier": "069_formations.geojson",
+    "n": 6139,
+    "octets": 5770311,
+    "sha256": "279910a2a964c38e0a40f10460bb8e7bc24758d0c3600832b05b340021433bc4",
+    "bbox": [
+     4.245573,
+     45.454216,
+     5.160326,
+     46.306304
+    ]
+   },
+   "failles": {
+    "fichier": "069_failles.geojson",
+    "n": 19008,
+    "octets": 6415954,
+    "sha256": "c215ee64ff8598214008a18247ad5b3a774d6053eb037bb613ae504c0149e1df",
+    "bbox": [
+     4.245573,
+     45.45432,
+     5.160326,
+     46.306304
+    ]
+   }
+  },
+  "070": {
+   "nom": "",
+   "formations": {
+    "fichier": "070_formations.geojson",
+    "n": 9025,
+    "octets": 11092215,
+    "sha256": "5b741af2f7b3408e508c80f3c1a28c41917b0e90bdc6fbf8a58b5465b9a78882",
+    "bbox": [
+     5.367065,
+     47.252535,
+     6.824947,
+     48.024099
+    ]
+   },
+   "failles": {
+    "fichier": "070_failles.geojson",
+    "n": 26804,
+    "octets": 10743514,
+    "sha256": "8ebc41f64e099a3db8e6752d2b96f2d81ddb5c06750b0f2d3b1e2aefd0d258e0",
+    "bbox": [
+     5.367073,
+     47.252535,
+     6.824947,
+     48.024099
+    ]
+   }
+  },
+  "071": {
+   "nom": "",
+   "formations": {
+    "fichier": "071_formations.geojson",
+    "n": 17345,
+    "octets": 19024374,
+    "sha256": "ca17209548771101c6c4214522b57ace1ba699b11128b9225c7f0287d192a994",
+    "bbox": [
+     3.62265,
+     46.155938,
+     5.465141,
+     47.155528
+    ]
+   },
+   "failles": {
+    "fichier": "071_failles.geojson",
+    "n": 53351,
+    "octets": 19788229,
+    "sha256": "fb267ebb2f1648efe28c7d2a51158263b4cf34a4cccc9f6be9d1cbed40a377d3",
+    "bbox": [
+     3.62265,
+     46.155938,
+     5.465141,
+     47.155518
+    ]
+   }
+  },
+  "072": {
+   "nom": "",
+   "formations": {
+    "fichier": "072_formations.geojson",
+    "n": 9033,
+    "octets": 12912131,
+    "sha256": "ab499646e8d5fac41b4a85e48a8a47ee19d5955d3366bd17181755ea4e439fa6",
+    "bbox": [
+     -0.447925,
+     47.568523,
+     0.916639,
+     48.484876
+    ]
+   },
+   "failles": {
+    "fichier": "072_failles.geojson",
+    "n": 24749,
+    "octets": 11020414,
+    "sha256": "8c8293646e126cd0eaa381fe83c9adfbf111b7738568b1cbe385c40361ca5004",
+    "bbox": [
+     -0.447925,
+     47.568523,
+     0.916567,
+     48.484876
+    ]
+   }
+  },
+  "073": {
+   "nom": "",
+   "formations": {
+    "fichier": "073_formations.geojson",
+    "n": 26921,
+    "octets": 24557193,
+    "sha256": "ebd93a662092332501630cfbde19cfc0a5fcf7379c3dc2e1092c6bcab6280add",
+    "bbox": [
+     5.622159,
+     45.051724,
+     7.185878,
+     45.937587
+    ]
+   },
+   "failles": {
+    "fichier": "073_failles.geojson",
+    "n": 72392,
+    "octets": 25017497,
+    "sha256": "7590c5520f3d7508db6cf8426346c46f855d0c97d19921255f30db83a8d719fd",
+    "bbox": [
+     5.622159,
+     45.051687,
+     7.185878,
+     45.937587
+    ]
+   }
+  },
+  "074": {
+   "nom": "",
+   "formations": {
+    "fichier": "074_formations.geojson",
+    "n": 16941,
+    "octets": 15810280,
+    "sha256": "6dcfd7294397b30b6c38f1cf6b1eee0300554ac8b2bfd33bddd586aa36bc0049",
+    "bbox": [
+     5.805448,
+     45.681785,
+     7.044883,
+     46.408148
+    ]
+   },
+   "failles": {
+    "fichier": "074_failles.geojson",
+    "n": 45576,
+    "octets": 15524432,
+    "sha256": "c11809047f819edaca979156bdaf5d4effd5366b558cd6c470c9a802b68d7619",
+    "bbox": [
+     5.805448,
+     45.681776,
+     7.044883,
+     46.408148
+    ]
+   }
+  },
+  "076": {
+   "nom": "",
+   "formations": {
+    "fichier": "076_formations.geojson",
+    "n": 10300,
+    "octets": 13775306,
+    "sha256": "57c06429dc9ca42fddada7f8d7d750de197d24eb42336f026dd5e40536a96afb",
+    "bbox": [
+     0.065594,
+     49.250779,
+     1.790589,
+     50.072218
+    ]
+   },
+   "failles": {
+    "fichier": "076_failles.geojson",
+    "n": 29637,
+    "octets": 12142375,
+    "sha256": "0f7f44b8716d8a0e30f83c22c1627bca0718da895a8f28c481f9694e7759ce88",
+    "bbox": [
+     0.065687,
+     49.250896,
+     1.790517,
+     50.072218
+    ]
+   }
+  },
+  "079": {
+   "nom": "",
+   "formations": {
+    "fichier": "079_formations.geojson",
+    "n": 5196,
+    "octets": 7802552,
+    "sha256": "5f8b9119fecc0888d9359718e2b37f760ebfd876e061854be2ffeaf7db6f07e2",
+    "bbox": [
+     -0.903444,
+     45.969668,
+     0.220411,
+     47.108412
+    ]
+   },
+   "failles": {
+    "fichier": "079_failles.geojson",
+    "n": 15329,
+    "octets": 6670316,
+    "sha256": "db3733f57ad41ad2778f3197560474c6dcdd6a1074856a11e9dac33750f2299f",
+    "bbox": [
+     -0.903387,
+     45.969668,
+     0.220411,
+     47.108412
+    ]
+   }
+  },
+  "080": {
+   "nom": "",
+   "formations": {
+    "fichier": "080_formations.geojson",
+    "n": 10983,
+    "octets": 13614926,
+    "sha256": "2a75b4ddb64b11d41d49e21391494ac05478a3fc784556cdcccc5c0d409ab5c7",
+    "bbox": [
+     1.379681,
+     49.571759,
+     3.203014,
+     50.36628
+    ]
+   },
+   "failles": {
+    "fichier": "080_failles.geojson",
+    "n": 28369,
+    "octets": 11763942,
+    "sha256": "6756b73586811af1e0b955ec4b957d70370fd9875ee652ba2f63b2d8311e2c97",
+    "bbox": [
+     1.379681,
+     49.571759,
+     3.203014,
+     50.366285
+    ]
+   }
+  },
+  "081": {
+   "nom": "",
+   "formations": {
+    "fichier": "081_formations.geojson",
+    "n": 28091,
+    "octets": 28752948,
+    "sha256": "0882a7c74dd46d2e0ff0793b5f36b7ba4da0917e364772815ace7098e8aa424e",
+    "bbox": [
+     1.535265,
+     43.382628,
+     2.937454,
+     44.201308
+    ]
+   },
+   "failles": {
+    "fichier": "081_failles.geojson",
+    "n": 78869,
+    "octets": 27923372,
+    "sha256": "af257052c7d2d0ffe9cb8b54ca3ca447edb92cfef1e115bda8fb2f25cde28acd",
+    "bbox": [
+     1.535265,
+     43.382628,
+     2.937454,
+     44.201308
+    ]
+   }
+  },
+  "082": {
+   "nom": "",
+   "formations": {
+    "fichier": "082_formations.geojson",
+    "n": 4867,
+    "octets": 7613419,
+    "sha256": "50963b447cfae94fa56ffe70ee513dc200b123db2ceb554f76d628e91b38b565",
+    "bbox": [
+     0.737586,
+     43.767697,
+     2.000616,
+     44.393786
+    ]
+   },
+   "failles": {
+    "fichier": "082_failles.geojson",
+    "n": 14302,
+    "octets": 6331807,
+    "sha256": "ceb4ac051b5016bf8b8d1cd58ef0af2388a135b82623e7cde93662b8f044eddd",
+    "bbox": [
+     0.737586,
+     43.767697,
+     2.000615,
+     44.393786
+    ]
+   }
+  },
+  "083": {
+   "nom": "",
+   "formations": {
+    "fichier": "083_formations.geojson",
+    "n": 19224,
+    "octets": 16925302,
+    "sha256": "55187bfca85b1e4ca5d0c4c0a40e08f7b193b4bf4e2d0047bd22d3a9eedff8b3",
+    "bbox": [
+     5.655763,
+     42.981814,
+     6.933712,
+     43.808764
+    ]
+   },
+   "failles": {
+    "fichier": "083_failles.geojson",
+    "n": 56167,
+    "octets": 19447723,
+    "sha256": "704ed8cfb392df8feb576114af7c04bef6bf64899bdda9312ddb26ce4ef93fa4",
+    "bbox": [
+     5.655763,
+     42.981814,
+     6.933712,
+     43.808702
+    ]
+   }
+  },
+  "084": {
+   "nom": "",
+   "formations": {
+    "fichier": "084_formations.geojson",
+    "n": 6547,
+    "octets": 7218421,
+    "sha256": "b8855ba671ec618073975529edd18ece298cd89c76cc3f5de88a8bd5f5b39d94",
+    "bbox": [
+     4.648333,
+     43.658722,
+     5.757326,
+     44.431556
+    ]
+   },
+   "failles": {
+    "fichier": "084_failles.geojson",
+    "n": 17673,
+    "octets": 6886618,
+    "sha256": "39f8c336c7ffe1bc9f33b20cd22af7fd908dfa3526dae36e802af69c6ee56e6a",
+    "bbox": [
+     4.648333,
+     43.658722,
+     5.757326,
+     44.431556
+    ]
+   }
+  },
+  "085": {
+   "nom": "",
+   "formations": {
+    "fichier": "085_formations.geojson",
+    "n": 11694,
+    "octets": 14880873,
+    "sha256": "657a7fb084173a66115ef529c8350e356d21d97ac72f9575560b3806c5edefb2",
+    "bbox": [
+     -2.400079,
+     46.266396,
+     -0.53778,
+     47.084967
+    ]
+   },
+   "failles": {
+    "fichier": "085_failles.geojson",
+    "n": 34326,
+    "octets": 13706797,
+    "sha256": "53b04a52cb6ecc82a06cb5ebd9296dba4473207ce68b6baeebd9893ace945c4b",
+    "bbox": [
+     -2.400011,
+     46.266396,
+     -0.53778,
+     47.084967
+    ]
+   }
+  },
+  "086": {
+   "nom": "",
+   "formations": {
+    "fichier": "086_formations.geojson",
+    "n": 4665,
+    "octets": 9381128,
+    "sha256": "065f052007deceaa26751213f9bce62f43c5b6915ab93598a38caa6b481409df",
+    "bbox": [
+     -0.105169,
+     46.048274,
+     1.21307,
+     47.175752
+    ]
+   },
+   "failles": {
+    "fichier": "086_failles.geojson",
+    "n": 13774,
+    "octets": 7141647,
+    "sha256": "00547273c2fe0957f8a5464624ea9bb8bc051a7fc6897914727fe59fd68ad9c8",
+    "bbox": [
+     -0.105169,
+     46.048274,
+     1.21307,
+     47.175752
+    ]
+   }
+  },
+  "087": {
+   "nom": "",
+   "formations": {
+    "fichier": "087_formations.geojson",
+    "n": 16115,
+    "octets": 15695258,
+    "sha256": "1e9ab68e821eba2837f7863ca4ac6aa14b4dccbeaed3b3a103c40c1a1caa4b8b",
+    "bbox": [
+     0.629752,
+     45.436438,
+     1.911203,
+     46.401599
+    ]
+   },
+   "failles": {
+    "fichier": "087_failles.geojson",
+    "n": 46234,
+    "octets": 16200956,
+    "sha256": "c5c0fc21fe77a04796224f27a1f7719d9de62117e5b1670389f13227ab15c915",
+    "bbox": [
+     0.629752,
+     45.436438,
+     1.911203,
+     46.401599
+    ]
+   }
+  },
+  "088": {
+   "nom": "",
+   "formations": {
+    "fichier": "088_formations.geojson",
+    "n": 7360,
+    "octets": 10438041,
+    "sha256": "566a14dd2082e816f05ca94e12e6c46b91858f09b73c1318fda970415e5a8ce1",
+    "bbox": [
+     5.39383,
+     47.813061,
+     7.19831,
+     48.513604
+    ]
+   },
+   "failles": {
+    "fichier": "088_failles.geojson",
+    "n": 21130,
+    "octets": 9165004,
+    "sha256": "46d5a55885e0859c897b494ea48ddde90e0bdffc91f5a62f0470186b939b5048",
+    "bbox": [
+     5.39383,
+     47.813061,
+     7.19831,
+     48.513548
+    ]
+   }
+  },
+  "089": {
+   "nom": "",
+   "formations": {
+    "fichier": "089_formations.geojson",
+    "n": 6872,
+    "octets": 11151939,
+    "sha256": "6350f45d150a76609d41de9c03f0d309079a650e2f963c71a35835abdfa0b632",
+    "bbox": [
+     2.848647,
+     47.310557,
+     4.340297,
+     48.400019
+    ]
+   },
+   "failles": {
+    "fichier": "089_failles.geojson",
+    "n": 19646,
+    "octets": 9431570,
+    "sha256": "f86014c75512f3af55cd8451c184e97fefcda9c8ef919d0ba78636e5f939440c",
+    "bbox": [
+     2.848647,
+     47.310565,
+     4.340297,
+     48.400019
+    ]
+   }
+  },
+  "090": {
+   "nom": "",
+   "formations": {
+    "fichier": "090_formations.geojson",
+    "n": 1281,
+    "octets": 1508240,
+    "sha256": "3bf9d8e6a954a741505a1fdab005ef24a7d0b86578172e4ac96910ecf5fe0fa2",
+    "bbox": [
+     6.756259,
+     47.433377,
+     7.143476,
+     47.825054
+    ]
+   },
+   "failles": {
+    "fichier": "090_failles.geojson",
+    "n": 4133,
+    "octets": 1544892,
+    "sha256": "4be385e80e976f16b4d4c9b21b60c2872fcbe5018fdff42dec9c5965f294243c",
+    "bbox": [
+     6.756259,
+     47.433377,
+     7.143476,
+     47.825054
+    ]
+   }
+  }
+ },
+ "indisponibles": [
+  "059",
+  "062",
+  "075",
+  "077",
+  "078",
+  "091",
+  "092",
+  "093",
+  "094",
+  "095"
+ ],
+ "nb_departements": 86,
+ "octets_total": 2269920699,
+ "nb_assets": 172
+}
